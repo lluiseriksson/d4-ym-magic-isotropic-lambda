@@ -1,0 +1,626 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\SO}{\mathrm{SO}}
+\newcommand{\U}{\mathrm{U}}
+\newcommand{\CP}{\mathbb{CP}}
+\newcommand{\BZ}{\mathrm{BZ}}
+\newcommand{\Ptet}{P_{\mathrm{tet}}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ReTr}{\operatorname{Re}\operatorname{Tr}}
+\newcommand{\Pf}{\operatorname{Pf}}
+\newcommand{\Acub}{\mathcal{A}_{\mathrm{cub}}}
+\newcommand{\Halt}{H_{\mathrm{alt}}}
+\newcommand{\MSbar}{\overline{\mathrm{MS}}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\RR}{\mathbb{R}}
+
+\title{\textbf{Exact $O(a^4 F^4)$ Rotational Isotropy at the Magic Supercritical Cure~II Point $w_{K_3}^* = \frac{2}{3}$, All-$N$ One-Loop $\Lambda$-Parameter Ratios, and Triality Coset Decomposition for 4D $D_4$ Lattice Yang--Mills}}
+
+\author{Lluis Eriksson\\
+\small Independent Researcher · AIRR.SCIENCE\\
+\small Record ID: \texttt{ARR-2026-7NN1GPAPAZ9TVB4H} (v1)\\
+\small Code \& Verification: \url{https://github.com/lluiseriksson/d4-ym-magic-isotropic-lambda}}
+
+\date{December 6, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We establish three exact structural theorems for four-dimensional $\SU(N)$ lattice Yang--Mills theory on the root lattice $D_4$ under the one-parameter, reflection-positive, tree-level $O(a^2)$-Symanzik-improved Cure~II family $S_{\mathrm{Cure\,II}}(w_{K_3}) = \beta\bigl[\alpha \sum_{K_3} u_{K_3} + \beta_P \sum_{\Ptet} u_{\Ptet}\bigr]$ with $\alpha = 3 w_{K_3}$, $\beta_P = 1 - w_{K_3}$, and exact continuum matching $g_0^2 = N/(3\beta)$. First, by evaluating the complete six-component $\mathfrak{so}(4)$ magnetic-flux fourth moments over all $32$ translation-inequivalent $K_3$ equilateral triangles and $72$ $\Ptet$ Petrie $4$-cycles per site, we show that the $W(F_4) = \mathrm{Aut}(D_4)$ point symmetry of $D_4$ (order $1{,}152$) restricts the quartic rotational-symmetry-breaking space on $\mathfrak{so}(4)$ to the unique invariant $S_4(F) + 12\Acub(F)$ (within the $4$-dimensional $W(B_4)$ and $5$-dimensional $W(D_4)$ quartic spaces), and that $K_3$ and $\Ptet$ carry \emph{opposite signs} in the exact ratio $-1 : +6$ on this anisotropy. Consequently, at the unique magic point $w_{K_3}^* = \frac{2}{3}$ ($\alpha = 2$, $\beta_P = \frac{1}{3}$), quartic rotational breaking cancels identically: $2\sum_{K_3}\Phi^4 + \frac{1}{3}\sum_{\Ptet}\Phi^4 = 4 I_2^2 - 4\Pf(F)^2 = 2 I_2^2 + \Tr(F^4)$, rendering the magic Cure~II action strictly $\SO(4)$-isotropic through $O(a^4 F^4)$ while simultaneously preserving tree-level $O(a^2)$ Symanzik improvement, strict Osterwalder--Schrader site-reflection positivity ($\alpha, \beta_P > 0$), and strict supercritical vacuum uniqueness ($w_{K_3}^* = \frac{2}{3} > \frac{1}{2}$), with rotational breaking postponed to $O(a^6 F^6)$ (exact normalized sixth-moment ratios $2 : \frac{7}{4} : \frac{4}{3}$). Second, we derive the exact all-$N$, all-$w_{K_3}$ one-loop bare-to-$\MSbar$ matching law $c_{\mathrm{lat}}^{D_4}(w_{K_3}, N) = \frac{11(4 - w_{K_3})}{192 N} + N\bigl[c_{N,0} + c_{N,1}(1 - w_{K_3}) + c_{N,2}(1 - w_{K_3})^2\bigr]$ with rigorously negative curvature $c_{N,2} = -\frac{1}{2\,\mathrm{Vol}}\|H_0^{-1/2}\Delta V_1 H_0^{-1/2}\|_F^2 < 0$, and compute the continuum coefficients via constant-$B$ background-field calculations on $D_4$ ($L = 6, 8, 10$) with exact spin-$1$ plus ghost Schwinger proper-time subtraction under an explicit lowest-Landau-level cut $B/m^2 \le 0.57$ (calibrated on $\ZZ^4$ against Dashen--Gross and on pure-$K_3$ $D_4$ against Di~Giacomo--Maggiore--Panagopoulos). Third, we prove an exact all-momentum real-symmetrized triality decomposition of the coset lattice Higgs Hessian $\tilde{H}_{\mathrm{alt}}(p) + \frac{3}{2}\tilde{v}^{\mathrm{tw}}(p)\tilde{v}^{\mathrm{tw}}(p)^T = 6\,\mathrm{diag}(s(p))(6 I_{12} - E E^T)\mathrm{diag}(s(p)) + \bigoplus_{r=0}^2 B_4(c_{(r)}(p))$ with manifest sum-of-squares positive-semidefinite inter-frame triality shear. All algebraic, group-theoretic, and combinatorial results are formally verified in standalone zero-dependency Lean~4.36.0 ($15$ theorems: $10$ loop-derived, $2$ $\mathfrak{so}(4)$/$W(F_4)$ matrix theorems, $1$ concrete $\SU(2)$ Pauli and $\SU(3)$ Gell-Mann matrix Fierz trace + general-$N$ theorem, and $2$ universal algebraic lemmas; zero \texttt{sorry}, standard core axioms only), AST-audited zero-float SymPy ($10/10$ certificates), and $14/14$ \texttt{pytest} checks, and corroborated by a $37$-chain machine-precision 4D $\SU(3)$ Metropolis Monte Carlo benchmark ($\max\|U^\dagger U - I\| = 1.11\times 10^{-15}$).
+\end{abstract}
+
+\tableofcontents
+
+% ==============================================================================
+\section{Introduction and Main Results}
+\label{sec:intro}
+% ==============================================================================
+
+Four-dimensional $\SU(N)$ lattice gauge theory on the body-centered hypercubic root lattice $D_4 = \{x \in \ZZ^4 : \sum_{\mu=0}^3 x_\mu \equiv 0 \pmod 2\}$ offers uniquely favorable continuum-limit rotational properties compared to the standard hypercubic lattice $\ZZ^4$~\cite{Celmaster1982,Celmaster1983,DiGiacomo1987,Eriksson2026C1,Eriksson2026C2}. Because the $24$ minimal nonzero vectors of $D_4$ form the root system of $\mathfrak{so}(8)$ and support an exact spherical $4$-design in $\RR^4$ invariant under the $1{,}152$-element Weyl group $W(F_4) = \mathrm{Aut}(D_4)$, every zero-straddling local plaquette action built from the $32$ equilateral triangles $K_3$ and $72$ regular-tetrahedron Petrie $4$-cycles $\Ptet$ per site automatically eliminates all dimension-six $O(a^2)$ rotational-symmetry-breaking tree-level Symanzik operators~\cite{Eriksson2026C2}.
+
+In our preceding series~\cite{Eriksson2026C3,Eriksson2026C4,Eriksson2026C5,Eriksson2026C6,Eriksson2026C7,Eriksson2026C8}, we resolved the classical and one-loop quantum vacuum structure of the reflection-positive, tree-level normalized Cure~II family
+\begin{equation}
+\label{eq:cure2-action}
+S_{\mathrm{Cure\,II}}(w_{K_3}) \;=\; \beta \sum_{x \in D_4} \left[
+  \alpha \sum_{t \in K_3(x)} \Bigl(1 - \frac{1}{N}\ReTr P_t\Bigr)
+  + \beta_P \sum_{\gamma \in \Ptet(x)} \Bigl(1 - \frac{1}{N}\ReTr P_\gamma\Bigr)
+\right],
+\end{equation}
+where $\alpha = 3 w_{K_3}$, $\beta_P = 1 - w_{K_3}$, $w_{K_3} \in [0, 1]$, and the tree-level normalization $\alpha + 3\beta_P = 3$ fixes the continuum Yang--Mills kinetic term uniformly across the entire family. With $D_4$ unit-cell hypervolume $\mathrm{Vol}(\RR^4 / D_4) = 2 a^4$ and $\alpha\sum_{K_3}\Phi^2 + \beta_P\sum_{\Ptet}\Phi^2 = 12 I_2(F)$ (Theorem~\ref{thm:flux-moments}), expanding~\eqref{eq:cure2-action} for smooth fields gives $S_{\mathrm{Cure\,II}} = \frac{3\beta}{N}\int d^4 x\,\frac{1}{4}(F_{\mu\nu}^a)^2 + O(a^2)$, establishing the exact bare-coupling dictionary
+\begin{equation}
+\label{eq:beta-g0-dict}
+\frac{1}{g_0^2} \;=\; \frac{3\beta}{N} \qquad\Longleftrightarrow\qquad g_0^2 \;=\; \frac{N}{3\beta}.
+\end{equation}
+As established in~\cite{Eriksson2026C7,Eriksson2026C8}, the Cure~II parameter space splits sharply at the universal critical threshold $w_{K_3}^{\mathrm{crit}} = \frac{1}{2}$: for $w_{K_3} < \frac{1}{2}$, constant involutive backgrounds $U_e \equiv J \in \SU(N)$ ($J^2 = I_N$, $J \neq \pm I_N$, forming Grassmannian manifolds such as $\CP^2$ for $\SU(3)$) become classically and quantum-mechanically stable false vacua inducing strong first-order hysteresis; for $w_{K_3} > \frac{1}{2}$ (the \emph{supercritical} regime), every non-trivial flat or involutive background is strictly unstable and the identity vacuum $U_e \equiv I_N$ is unique up to gauge and center symmetry.
+
+Three fundamental questions remained open in the $D_4$ Yang--Mills programme:
+\begin{enumerate}
+\item \textbf{Optimal $O(a^4 F^4)$ isotropy inside the supercritical Cure~II window:} Although all $w_{K_3} \in [0, 1]$ share identical tree-level $O(a^2)$ Symanzik improvement, generic $w_{K_3}$ breaks continuous $\SO(4)$ rotational invariance at quartic field-strength order $O(a^4 F^4)$ through the unique $W(F_4)$-invariant quartic anisotropy $S_4 + 12\Acub$. Does a choice of $w_{K_3} \in (\frac{1}{2}, 1)$ exist that eliminates this quartic rotational-breaking invariant identically?
+\item \textbf{Exact all-$N$, all-$w_{K_3}$ $\Lambda$-parameter conversion:} To connect non-perturbative $D_4$ Cure~II simulations to continuum $\MSbar$ physics and to standard hypercubic $\ZZ^4$ Wilson benchmarks, one needs the exact one-loop bare-to-$\MSbar$ matching coefficient $c_{\mathrm{lat}}^{D_4}(w_{K_3}, N)$ and the exact $\Lambda_{D_4}^{\mathrm{Cure\,II}}(w_{K_3}) / \Lambda_{\MSbar}$ and $\Lambda_{D_4}^{\mathrm{Cure\,II}}(w_{K_3}) / \Lambda_{D_4}^{K_3}$ ratios for all $N \ge 2$ and all $w_{K_3} \in [0, 1]$.
+\item \textbf{Analytical operator structure of the coset lattice Higgs Hessian:} In~\cite{Eriksson2026C7,Eriksson2026C8}, the coset lattice Higgs Hessian $\Halt(p)$ around involutive vacua was shown numerically to possess a uniform spectral gap $\lambda_2(\Halt(p)) \ge 8$ across the $4$D Brillouin zone, attained at $M^* = (\pi, 0, 0, 0)$. What is the exact closed-form algebraic structure of $\Halt(p)$ in terms of the $D_4$ triality frames?
+\end{enumerate}
+
+The present work answers all three questions in closed form:
+\begin{itemize}
+\item \textbf{Theorem~\ref{thm:magic-isotropy} (Magic Supercritical $O(a^4 F^4)$ Isotropy):} Across all six independent components of $F_{\mu\nu} \in \mathfrak{so}(4)$, the full point group $W(F_4) = \mathrm{Aut}(D_4)$ locks the two $W(B_4)$ quartic rotational-breaking forms $S_4(F)$ and $\Acub(F)$ into the unique $W(F_4)$-invariant combination $S_4 + 12\Acub$. Remarkably, $\sum_{K_3}\Phi^4$ and $\sum_{\Ptet}\Phi^4$ carry \emph{opposite signs} on $S_4 + 12\Acub$ in exact ratio $-1 : +6$. Hence at the \emph{unique} Cure~II point $w_{K_3}^* = \frac{2}{3}$ ($\alpha = 2$, $\beta_P = \frac{1}{3}$), the $W(F_4)$ quartic anisotropy vanishes identically, leaving the strictly $\SO(4)$-invariant form $4 I_2^2 - 4\Pf(F)^2 = 2 I_2^2 + \Tr(F^4)$. Crucially, $w_{K_3}^* = \frac{2}{3} > \frac{1}{2}$ lies strictly inside the reflection-positive, hysteresis-free supercritical phase. Rotational symmetry breaking is postponed to $O(a^6 F^6)$, verified by three $\SO(4)$-conjugate simple bivectors with normalized sixth-moment ratios $2 : \frac{7}{4} : \frac{4}{3}$ (Theorem~\ref{thm:o6-breaking}).
+\item \textbf{Theorem~\ref{thm:lambda-law} and Section~\ref{sec:lambda} (All-$N$ Concave Quadratic $\Lambda$ Law):} Because the zero-field $B = 0$ Cure~II gluon propagator $H_0^{-1}$ is strictly $w_{K_3}$-independent while the one-loop background-field vertices are affine in $w_{K_3}$, the exact bare-to-$\MSbar$ matching coefficient obeys
+\begin{equation}
+\label{eq:clat-intro}
+c_{\mathrm{lat}}^{D_4}(w_{K_3}, N) \;=\; \frac{11(4 - w_{K_3})}{192 N} + N\Bigl[c_{N,0} + c_{N,1}(1 - w_{K_3}) + c_{N,2}(1 - w_{K_3})^2\Bigr],
+\end{equation}
+with exact $1/N$ Fierz coefficient $\frac{11(4 - w_{K_3})}{192}$ and rigorously negative quadratic curvature $c_{N,2} = -\frac{1}{2\,\mathrm{Vol}}\|H_0^{-1/2}\Delta V_1 H_0^{-1/2}\|_F^2 < 0$. Using constant-$B$ background-field calculations on $D_4$ ($L = 6, 8, 10$) with exact continuum spin-$1$ plus ghost Schwinger proper-time subtraction and overdetermined $m^2 \to 0$ fits under an explicit lowest-Landau-level cut $B/m^2 \le 0.57$, we extract $(c_{N,0}, c_{N,1}, c_{N,2})$, recover Di~Giacomo--Maggiore--Panagopoulos~\cite{DiGiacomo1987} at $w_{K_3} = 1$, and provide complete $\Lambda$-ratio tables for $\SU(2)$, $\SU(3)$, and $\SU(4)$ across $w_{K_3} \in [0, 1]$.
+\item \textbf{Theorem~\ref{thm:triality-decomp} (Exact Triality Coset Decomposition):} In the real-symmetrized basis, the $12\times 12$ coset lattice Higgs Hessian satisfies the exact all-momentum identity
+\begin{equation}
+\label{eq:triality-intro}
+\tilde{H}_{\mathrm{alt}}(p) + \frac{3}{2}\tilde{v}^{\mathrm{tw}}(p)\tilde{v}^{\mathrm{tw}}(p)^T
+\;=\; 6\,\mathrm{diag}\bigl(s(p)\bigr)\bigl(6 I_{12} - E E^T\bigr)\mathrm{diag}\bigl(s(p)\bigr)
+\;+\; \bigoplus_{r=0}^2 B_4\bigl(c_{(r)}(p)\bigr),
+\end{equation}
+where the inter-frame triality shear equals $6\sum_{0\le r < r' \le 2}\|y_r - y_{r'}\|^2 \succeq 0$ identically and each $4\times 4$ triality-frame block has the closed form $B_4(\mathbf{c}) = 24\,\mathrm{diag}(\mathbf{c}^2) + 6\mathbf{c}\mathbf{c}^T + 8 T_4(\mathbf{c})$.
+\end{itemize}
+
+All algebraic, group-theoretic, and combinatorial results are formally machine-checked in standalone zero-dependency Lean~4.36.0 ($15$ theorems: $10$ loop-derived from the $D_4$ root and cycle complex, $2$ $\mathfrak{so}(4)$/$W(F_4)$ matrix theorems, $1$ concrete $\SU(2)$ Pauli and $\SU(3)$ Gell-Mann matrix Fierz trace + general-$N$ theorem, and $2$ universal algebraic lemmas; zero \texttt{sorry}, zero \texttt{native\_decide}, standard core axioms \texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound} only), independently verified by an AST-audited zero-float SymPy suite ($10/10$ certificates) and $14/14$ \texttt{pytest} tests, and benchmarked non-perturbatively by a $37$-chain machine-precision 4D $\SU(3)$ Metropolis Monte Carlo study of the magic action $w_{K_3}^* = \frac{2}{3}$.
+
+% ==============================================================================
+\section{Geometry of the \texorpdfstring{$D_4$}{D4} Complex and Exact \texorpdfstring{$O(a^4 F^4)$}{O(a4 F4)} Isotropy}
+\label{sec:magic-isotropy}
+% ==============================================================================
+
+\subsection{Triality Frames and Loop Complex}
+Let $D_4 = \{x \in \ZZ^4 : x_0 + x_1 + x_2 + x_3 \in 2\ZZ\}$ with unit-cell hypervolume $\mathrm{Vol}(\RR^4 / D_4) = 2 a^4$ and nearest-neighbor link length $a_{\mathrm{NN}} = \sqrt{2}\,a$. We set $a = 1$ in intermediate lattice algebra and restore $a_{\mathrm{NN}} = \sqrt{2}\,a$ explicitly when comparing $\Lambda$-parameters against $\ZZ^4$. The $12$ positive roots $\{e_0, \dots, e_{11}\}$ of $D_4$ partition canonically into three $4$-element mutually orthogonal \emph{triality frames}:
+\begin{align}
+E_0 &= \bigl\{(1,\pm 1,0,0),\;(0,0,1,\pm 1)\bigr\}, \nonumber\\
+E_1 &= \bigl\{(1,0,\pm 1,0),\;(0,1,0,\pm 1)\bigr\}, \label{eq:triality-frames}\\
+E_2 &= \bigl\{(1,0,0,\pm 1),\;(0,1,\pm 1,0)\bigr\}. \nonumber
+\end{align}
+Stacking the $12$ positive roots as rows of $E \in \ZZ^{12\times 4}$ and each frame as $E_r \in \ZZ^{4\times 4}$ yields the exact orthogonality identities
+\begin{equation}
+\label{eq:frame-orthog}
+E_r E_r^T = E_r^T E_r = 2 I_4 \quad (r = 0,1,2), \qquad E^T E = 6 I_4.
+\end{equation}
+Shifting each simplex's lexicographically minimal vertex to $0$ maps its remaining vertices uniquely into the positive roots $\Phi^+(D_4)$: every unordered pair $a < b$ in $\Phi^+(D_4)$ with $a \cdot b = 1$ spans an equilateral triangle $K_3 = (0, a, b)$ ($32$ translation-inequivalent triangles per site), and every ordered triple $a < b < c$ in $\Phi^+(D_4)$ with pairwise inner product $1$ spans a regular tetrahedron $K_4 = (0, a, b, c)$ ($24$ tetrahedra per site), each carrying $3$ Hamiltonian Petrie $4$-cycles ($72$ $\Ptet$ cycles per site). These counts and both $E_r^T E_r = 2 I_4$ and $E_r E_r^T = 2 I_4$ are verified directly from the integer root list in Lean~4 (\texttt{d4\_loop\_counts}, \texttt{d4\_triality\_frame\_orthogonality}).
+
+\subsection{Complete Six-Component \texorpdfstring{$\mathfrak{so}(4)$}{so(4)} Flux Moments and \texorpdfstring{$W(F_4)$}{W(F4)} Invariant Theory}
+Consider an arbitrary constant Abelian or Cartan-aligned field strength $F_{\mu\nu} = -F_{\nu\mu} \in \mathfrak{so}(4)$ with six independent components $(F_{01}, F_{02}, F_{03}, F_{12}, F_{13}, F_{23})$. By discrete Stokes' theorem, the magnetic flux enclosed by a closed vertex cycle $\gamma = (v_0, v_1, \dots, v_{k-1})$ in $D_4$ is
+\begin{equation}
+\label{eq:stokes-flux}
+\Phi(\gamma; F) \;=\; \frac{1}{2}\sum_{j=0}^{k-1} \sum_{0 \le \mu < \nu \le 3} F_{\mu\nu}\bigl(v_j^\mu v_{j+1}^\nu - v_j^\nu v_{j+1}^\mu\bigr).
+\end{equation}
+Notice that $2\Phi(\gamma; F)$ is a linear form in the six components of $F$ with exact integer coefficients.
+
+To classify all quartic polynomials in $F$ invariant under the lattice symmetry hierarchy $W(D_4) \subset W(B_4) \subset W(F_4) \subset \mathrm{O}(4)$, recall that the ring of $\SO(4)$-invariant polynomials on $\mathfrak{so}(4)$ is generated by the two quadratic invariants
+\begin{equation}
+\label{eq:so4-invs}
+I_2(F) \;=\; \sum_{0\le\mu<\nu\le 3} F_{\mu\nu}^2 \;=\; -\frac{1}{2}\Tr(F^2),
+\qquad
+\Pf(F) \;=\; F_{01}F_{23} - F_{02}F_{13} + F_{03}F_{12},
+\end{equation}
+which satisfy the universal $4\times 4$ matrix trace identity
+\begin{equation}
+\label{eq:trF4-id}
+\Tr(F^4) \;=\; 2 I_2(F)^2 - 4 \Pf(F)^2.
+\end{equation}
+The quartic invariant spaces along the discrete lattice chain have exact dimensions:
+\begin{itemize}
+\item Under the Weyl group $W(D_4)$ (all coordinate permutations and even numbers of sign flips, order $192$), the space of quartic invariants on $\mathfrak{so}(4)$ is \textbf{$5$-dimensional}, including a fifth single-sign-flip-odd invariant $\mathcal{O}_4(F)$.
+\item Under the hyperoctahedral group $W(B_4)$ (all coordinate permutations and all sign flips, order $384$), $\mathcal{O}_4(F)$ is projected out, leaving a \textbf{$4$-dimensional} space spanned by $\{I_2^2, \Pf^2, S_4, \Acub\}$, where
+\begin{align}
+S_4(F) &\;=\; F_{01}^4 + F_{02}^4 + F_{03}^4 + F_{12}^4 + F_{13}^4 + F_{23}^4, \label{eq:S4-def}\\
+\Acub(F) &\;=\; F_{01}F_{02}F_{13}F_{23} - F_{01}F_{03}F_{12}F_{23} + F_{02}F_{03}F_{12}F_{13}, \label{eq:Acub-def}
+\end{align}
+with $\Pf(F)^2 = F_{01}^2 F_{23}^2 + F_{02}^2 F_{13}^2 + F_{03}^2 F_{12}^2 - 2\Acub(F)$.
+\item The full point automorphism group of the $D_4$ root lattice and its $K_3$/$\Ptet$ complex is the Weyl group \textbf{$W(F_4) = \mathrm{Aut}(D_4)$ (order $1{,}152$)}, generated by $W(B_4)$ together with the orthogonal Hadamard/triality involution
+\begin{equation}
+\label{eq:hadamard-H}
+H \;=\; \frac{1}{2}\begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & -1 & -1 \\ 1 & -1 & 1 & -1 \\ 1 & -1 & -1 & 1 \end{pmatrix},
+\qquad H^T H = I_4.
+\end{equation}
+Under $F \mapsto F' = H F H^T$, neither $S_4(F)$ nor $\Acub(F)$ is individually invariant, whereas their unique combination $S_4(F) + 12\Acub(F)$ is strictly $W(F_4)$-invariant (formally machine-checked in Lean~4 \path{wF4_hadamard_invariance_S4_plus_12Acub} and SymPy \texttt{cert\_02}). Consequently, the $W(F_4)$-invariant quartic space on $\mathfrak{so}(4)$ is \textbf{$3$-dimensional}, spanned by $\{I_2^2, \Pf^2, S_4 + 12\Acub\}$.
+\end{itemize}
+
+\begin{theorem}[Exact Flux Moments of $K_3$ and $\Ptet$]
+\label{thm:flux-moments}
+For every antisymmetric field strength $F_{\mu\nu} \in \mathfrak{so}(4)$, the quadratic and quartic magnetic-flux moments summed over the $32$ translation-inequivalent $K_3$ triangles and $72$ $\Ptet$ Petrie $4$-cycles per $D_4$ site satisfy the exact identities:
+\begin{align}
+\sum_{t \in K_3} \Phi(t; F)^2 &\;=\; 4\,I_2(F),
+&
+\sum_{\gamma \in \Ptet} \Phi(\gamma; F)^2 &\;=\; 12\,I_2(F), \label{eq:m2-exact}\\
+\sum_{t \in K_3} \Phi(t; F)^4 &\;=\; \frac{3}{2}I_2^2 - 3\,\Pf^2 - \frac{1}{2}\bigl(S_4 + 12\Acub\bigr), \label{eq:m4-k3}\\
+\sum_{\gamma \in \Ptet} \Phi(\gamma; F)^4 &\;=\; 3\,I_2^2 + 6\,\Pf^2 + 3\bigl(S_4 + 12\Acub\bigr). \label{eq:m4-ptet}
+\end{align}
+\end{theorem}
+
+\begin{proof}
+Because $\Phi(\gamma; F)$ is linear in the six components of $F$, the second and fourth sums contract against the symmetric $6\times 6$ and $6\times 6\times 6\times 6$ area-vector moment tensors $M_2$ and $M_4$ of $K_3$ and $\Ptet$. Direct summation over the $32$ triangles and $72$ Petrie cycles (verified in Lean~4.36.0 over arbitrary universal integers $F_{01}, \dots, F_{23} \in \ZZ$ via \texttt{k3\_second\_moment\_exact}, \texttt{ptet\_second\_moment\_exact}, \texttt{k3\_fourth\_moment\_exact}, and \texttt{ptet\_fourth\_moment\_exact}, and independently by symbolic polynomial expansion in SymPy \texttt{cert\_02}) yields the cleared-denominator integer identities for $(2\Phi)^2$ and $(2\Phi)^4$; dividing by $4$ and $16$ respectively gives \eqref{eq:m2-exact}--\eqref{eq:m4-ptet}.
+\end{proof}
+
+\subsection{The Magic Supercritical Cure~II Point \texorpdfstring{$w_{K_3}^* = \frac{2}{3}$}{wK3* = 2/3}}
+While $W(F_4) = \mathrm{Aut}(D_4)$ symmetry enforces the $1:12$ lock in $S_4 + 12\Acub$ for both $K_3$ and $\Ptet$, it does \emph{not} fix the signs or magnitudes of their coefficients. The non-trivial geometric miracle revealed by~\eqref{eq:m4-k3}--\eqref{eq:m4-ptet} is that $K_3$ and $\Ptet$ carry \textbf{opposite signs} ($-\frac{1}{2}$ vs.\ $+3$, exact ratio $-1 : +6$) on the unique $W(F_4)$ quartic anisotropy. Expanding~\eqref{eq:cure2-action} for smooth constant-field backgrounds,
+\begin{equation}
+\label{eq:smooth-expand}
+\alpha \sum_{K_3}\bigl(1 - \cos\Phi\bigr) + \beta_P \sum_{\Ptet}\bigl(1 - \cos\Phi\bigr)
+\;=\; 6 I_2(F) \;-\; \frac{1}{24}\Bigl(\alpha \sum_{K_3}\Phi^4 + \beta_P \sum_{\Ptet}\Phi^4\Bigr) + O(a^6 F^6),
+\end{equation}
+we immediately obtain our first main theorem.
+
+\begin{theorem}[Exact $O(a^4 F^4)$ $\SO(4)$ Isotropy and Uniqueness at $w_{K_3}^* = \frac{2}{3}$]
+\label{thm:magic-isotropy}
+Along the tree-level normalized Cure~II family $\alpha = 3 w_{K_3}$, $\beta_P = 1 - w_{K_3}$, the quartic flux moment equals
+\begin{equation}
+\label{eq:quartic-w}
+\alpha \sum_{K_3}\Phi^4 + \beta_P \sum_{\Ptet}\Phi^4
+\;=\; \Bigl(3 + \frac{3}{2}w_{K_3}\Bigr) I_2^2 + (6 - 15 w_{K_3})\Pf^2 + \Bigl(3 - \frac{9}{2}w_{K_3}\Bigr)\bigl(S_4 + 12\Acub\bigr).
+\end{equation}
+Consequently, there exists a \emph{unique} weight $w_{K_3}^* = \frac{2}{3}$ ($\alpha = 2$, $\beta_P = \frac{1}{3}$, relative ratio $\alpha : \beta_P = 6 : 1$) at which the unique $W(F_4)$ quartic rotational-breaking invariant vanishes identically:
+\begin{equation}
+\label{eq:magic-quartic-so4}
+2\sum_{K_3}\Phi^4 + \frac{1}{3}\sum_{\Ptet}\Phi^4
+\;=\; 4 I_2(F)^2 - 4\Pf(F)^2
+\;=\; 2 I_2(F)^2 + \Tr(F^4)
+\;=\; \frac{1}{2}\bigl(\Tr F^2\bigr)^2 + \Tr(F^4),
+\end{equation}
+which is strictly $\SO(4)$-invariant for all $F \in \mathfrak{so}(4)$. Moreover, this unique magic point simultaneously satisfies:
+\begin{enumerate}
+\item Exact tree-level $O(a^2)$ Symanzik rotational improvement (inherited from the entire zero-straddling Cure~II family);
+\item Exact tree-level $O(a^4 F^4)$ $\SO(4)$ rotational isotropy;
+\item Strict Osterwalder--Schrader site-reflection positivity ($\alpha = 2 > 0$, $\beta_P = \frac{1}{3} > 0$, zero-straddling cells);
+\item Strict supercritical vacuum uniqueness ($w_{K_3}^* = \frac{2}{3} > \frac{1}{2}$), completely eliminating all $\SU(N)$ Grassmannian / $\CP^2$ false vacua.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Exact $O(a^6 F^6)$ Onset of Rotational Symmetry Breaking]
+\label{thm:o6-breaking}
+At the magic point $w_{K_3}^* = \frac{2}{3}$, $\SO(4)$ rotational symmetry breaking enters precisely at order $O(a^6 F^6)$. Specifically, the three simple bivectors ($\Pf(F) = 0$, hence $\SO(4)$-conjugate after normalizing by $\sqrt{I_2}$)
+\begin{equation}
+F^{(A)} = e_0 \wedge e_1 \;(I_2=1), \qquad
+F^{(B)} = e_0 \wedge (e_1 + e_2) \;(I_2=2), \qquad
+F^{(C)} = e_0 \wedge (e_1 + e_2 + e_3) \;(I_2=3)
+\end{equation}
+yield three distinct normalized sixth moments:
+\begin{equation}
+\frac{2\sum_{K_3}\Phi(F)^6 + \frac{1}{3}\sum_{\Ptet}\Phi(F)^6}{I_2(F)^3}
+\;=\; \begin{cases}
+2 & \text{for } F = F^{(A)},\\
+\frac{7}{4} & \text{for } F = F^{(B)},\\
+\frac{4}{3} & \text{for } F = F^{(C)},
+\end{cases}
+\end{equation}
+standing in exact ratio $24 : 21 : 16$.
+\end{theorem}
+
+\begin{remark}[Scope of $O(a^4)$ Isotropy]
+Theorem~\ref{thm:magic-isotropy} establishes exact tree-level $\SO(4)$ rotational isotropy of the constant-field $O(a^4 F^4)$ term (dimension-eight field-strength operators without covariant derivatives) for all gauge groups $\SU(N)$ in the Cartan sector and arbitrary constant commuting backgrounds. Higher-derivative dimension-eight operators of the form $a^4 \Tr(D_\mu D_\nu F_{\rho\sigma})^2$ are not claimed to be isotropic at $w_{K_3}^* = \frac{2}{3}$ and require non-nearest-neighbor loops to cancel separately; however, in constant-field and slowly varying long-distance observables, eliminating the $W(F_4)$ $O(a^4 F^4)$ anisotropy removes the leading non-derivative rotational violation on $D_4$.
+\end{remark}
+
+% ==============================================================================
+\section{All-\texorpdfstring{$N$}{N}, All-\texorpdfstring{$w_{K_3}$}{wK3} One-Loop \texorpdfstring{$\Lambda$}{Lambda}-Parameter Ratios}
+\label{sec:lambda}
+% ==============================================================================
+
+\subsection{Exact \texorpdfstring{$1/N$}{1/N} Fierz Tadpole and Concave Quadratic Structure}
+We relate the bare lattice coupling $g_0^2 = N/(3\beta)$ of the $D_4$ Cure~II action~\eqref{eq:beta-g0-dict} to the continuum $\MSbar$ coupling $g_{\MSbar}^2(\mu)$ via the standard background-field one-loop matching relation~\cite{DashenGross1981,Weisz1983,DiGiacomo1987}:
+\begin{equation}
+\label{eq:matching-def}
+\frac{1}{g_{\MSbar}^2(\mu)} \;=\; \frac{1}{g_0^2} + 2 b_0 \ln(a\mu) + c_{\mathrm{lat}}^{D_4}(w_{K_3}, N) + O(g_0^2),
+\qquad
+b_0 \;=\; \frac{11 N}{48\pi^2},
+\end{equation}
+consistent with asymptotic freedom $\mu\frac{d}{d\mu}\bigl(g_{\MSbar}^{-2}(\mu)\bigr) = +2 b_0 > 0$. The lattice scale parameter in $a = 1$ units is $\Lambda_{\mathrm{lat}}^{(a=1)} = a^{-1} e^{-1/(2 b_0 g_0^2)} (b_0 g_0^2)^{-b_1/(2 b_0^2)}$, whereas in nearest-neighbor link-length units $a_{\mathrm{NN}} = \sqrt{2}\,a$ (the standard Celmaster / Di~Giacomo--Maggiore--Panagopoulos convention~\cite{Celmaster1982,DiGiacomo1987}) we have
+\begin{equation}
+\label{eq:lambda-conv}
+\frac{\Lambda_{\MSbar}}{\Lambda_{D_4,\mathrm{NN}}(w_{K_3})}
+\;=\; \sqrt{2}\,\frac{\Lambda_{\MSbar}}{\Lambda_{D_4}^{(a=1)}(w_{K_3})}
+\;=\; \sqrt{2}\,\exp\!\left(-\frac{c_{\mathrm{lat}}^{D_4}(w_{K_3}, N)}{2 b_0}\right),
+\end{equation}
+and the relative $\Lambda$-ratio between any Cure~II weight $w_{K_3}$ and pure-$K_3$ ($w_{K_3} = 1$) is convention-independent:
+\begin{equation}
+\label{eq:lambda-rel}
+\frac{\Lambda_{D_4}^{\mathrm{Cure\,II}}(w_{K_3})}{\Lambda_{D_4}^{K_3}}
+\;=\; \exp\!\left(+\frac{c_{\mathrm{lat}}^{D_4}(w_{K_3}, N) - c_{\mathrm{lat}}^{D_4}(1, N)}{2 b_0}\right).
+\end{equation}
+
+\begin{theorem}[Exact All-$N$ $1/N$ Fierz Tadpole and Concave Quadratic Law]
+\label{thm:lambda-law}
+For every $N \ge 2$ and every $w_{K_3} \in [0, 1]$, the one-loop bare-to-$\MSbar$ matching coefficient of the $D_4$ Cure~II action decomposes exactly as
+\begin{equation}
+\label{eq:clat-exact}
+c_{\mathrm{lat}}^{D_4}(w_{K_3}, N)
+\;=\; \frac{11(4 - w_{K_3})}{192 N}
+\;+\; N\Bigl[c_{N,0} + c_{N,1}(1 - w_{K_3}) + c_{N,2}(1 - w_{K_3})^2\Bigr],
+\end{equation}
+where:
+\begin{enumerate}
+\item The entire $1/N$ contribution arises from the quartic Cartan--quantum tadpole vertex, governed by the $\SU(N)$ Fierz trace identity (for $\Tr(T^a T^b) = \frac{1}{2}\delta^{ab}$)
+\begin{equation}
+\label{eq:fierz-id}
+4\sum_{b=1}^{N^2-1}\Tr(T^0 T^0 T^b T^b) + 2\sum_{b=1}^{N^2-1}\Tr(T^0 T^b T^0 T^b)
+\;=\; \frac{N^2 - 1}{N} - \frac{1}{2N} \;=\; N - \frac{3}{2N},
+\end{equation}
+combined with the dimensionless $w_{K_3}$-independent one-loop plaquette variance coefficients of~\cite{Eriksson2026C8}, $\sigma_{K_3} = \frac{11}{16}$ and $\sigma_{\Ptet} = \frac{11}{12}$ (defined by $\langle u_p\rangle = \frac{N^2 - 1}{4N}\sigma_p g_0^2 + O(g_0^4)$), whose effective weighted variance coefficient is $\sigma_{\mathrm{eff}}(w_{K_3}) = w_{K_3}\sigma_{K_3} + (1 - w_{K_3})\sigma_{\Ptet} = \frac{11(4 - w_{K_3})}{48}$. This yields the exact tadpole shift
+\begin{equation}
+\label{eq:tadpole-shift}
+\Delta_{\mathrm{tad}}^{D_4}(w_{K_3}, N)
+\;=\; -\frac{1}{6}\sigma_{\mathrm{eff}}(w_{K_3})\Bigl(N - \frac{3}{2N}\Bigr)
+\;=\; -\frac{11(4 - w_{K_3})}{288}N + \frac{11(4 - w_{K_3})}{192 N},
+\end{equation}
+reproducing the Dashen--Gross $\ZZ^4$ Wilson value $c_{1/N}^{\ZZ^4} = \frac{1}{4}\sigma_W = \frac{1}{8}$ (for dimensionless $\sigma_W = \frac{1}{2}$) and yielding on $D_4$:
+\[
+c_{1/N}^{D_4}(1) = \frac{11}{64}, \qquad
+c_{1/N}^{D_4}\!\Bigl(\frac{2}{3}\Bigr) = \frac{55}{288}, \qquad
+c_{1/N}^{D_4}\!\Bigl(\frac{1}{2}\Bigr) = \frac{77}{384}, \qquad
+c_{1/N}^{D_4}(0) = \frac{11}{48}.
+\]
+\item The $O(N)$ coefficient $c_N(w_{K_3})$ is an \emph{exact} degree-$2$ polynomial in $t = 1 - w_{K_3}$ with strictly negative quadratic curvature $c_{N,2} < 0$. Indeed, at $B = 0$ the gauge-fixed gluon operator $H_0 = \frac{3}{2}H_{K_3}(0) + \frac{1}{3}G_0 G_0^\dagger = \frac{1}{2}H_{\Ptet}(0) + \frac{1}{3}G_0 G_0^\dagger$ (where $G_0$ denotes the background-covariant gauge incidence operator) is strictly independent of $w_{K_3}$ (the $K_3$/$\Ptet$ quadratic degeneracy proved in~\cite{Eriksson2026C2,Eriksson2026C8}), while the $O(B)$ and $O(B^2)$ vertices in the complex charged operator $H(B; t) = H_0 + B\bigl(V_1(1) + t\,\Delta V_1\bigr) + B^2\bigl(V_2(1) + t\,\Delta V_2\bigr)$ are strictly affine in $t = 1 - w_{K_3}$. Expanding $\Gamma_{\mathrm{chg}} = \Tr\ln H(B; t)$ to $O(B^2 t^2)$ gives $-\frac{1}{2} B^2 t^2 \Tr(H_0^{-1}\Delta V_1 H_0^{-1}\Delta V_1)$; dividing by $\mathrm{Vol}\cdot(\frac{1}{2} B^2)$ and by $N = 2$ yields
+\begin{equation}
+\label{eq:concavity}
+c_{N,2} \;=\; -\frac{1}{2\,\mathrm{Vol}}\bigl\|H_0^{-1/2}\,\Delta V_1\,H_0^{-1/2}\bigr\|_F^2 \;<\; 0,
+\end{equation}
+strictly negative because $\Delta V_1 \neq 0$ (since $K_3$ and $\Ptet$ enclose distinct magnetic fluxes on shared links).
+\end{enumerate}
+\end{theorem}
+
+The Fierz matrix trace identity~\eqref{eq:fierz-id} is directly machine-checked by concrete matrix multiplication over all $3$ $\SU(2)$ Pauli generators and all $8$ $\SU(3)$ Gell-Mann generators plus general-$N$ contraction in Lean~4 (\path{sun_fierz_matrix_traces_and_general_N}) and symbolically in SymPy (\texttt{cert\_05}); the universal strict quadratic concavity lemma ($-\sum_i (A_i + t B_i)^2$ has strictly negative $t^2$ coefficient whenever $\exists i, B_i \neq 0$) is machine-checked in Lean~4 (\texttt{quadratic\_concavity\_law}) and SymPy (\texttt{cert\_06}).
+
+\subsection{Constant-\texorpdfstring{$B$}{B} Background-Field Calculation and Exact Schwinger Subtraction}
+To evaluate the three universal $O(N)$ constants $(c_{N,0}, c_{N,1}, c_{N,2})$ cleanly without Feynman-diagram algebra, we place an exact quantized constant Abelian magnetic field $B = \frac{4\pi}{L^2}$ in the $(0,1)$-plane along the $\SU(2)$ Cartan generator $T^3 = \frac{1}{2}\sigma_3$ on a periodic $L \times L$ $(x_0, x_1)$-torus, Fourier-transformed over the transverse $(x_2, x_3)$ momenta $(p_2, p_3) \in [0, 2\pi)^2$ on an $M_t \times M_t$ mesh (exploiting the exact $8$-fold $D_4$ dihedral symmetry in $(p_2, p_3)$). Using $B = 4\pi/L^2$ ensures exact periodic boundary conditions for the adjoint charged fields $A^\pm$ with zero boundary sign flip; across every $(p_2, p_3)$ point we verify exact background gauge invariance: $\max\|H_{K_3}(B) G(B)\|_\infty \le 5.41\times 10^{-15}$ and $\max\|H_{\Ptet}(B) G(B)\|_\infty \le 1.95\times 10^{-14}$ on $L=8$ ($\le 7.17\times 10^{-15}$ and $\le 2.75\times 10^{-14}$ on $L=10$; $\le 1.2\times 10^{-15}$ on $\ZZ^4$).
+
+At finite $B$ and finite IR regulator mass $m^2 > B$, the continuum charged spin-$1$ plus ghost one-loop effective action in a constant magnetic field contains higher-order Nielsen--Olesen / Landau-level corrections in $\alpha = B/m^2 < 1$ beyond the $O(B^2)$ term:
+\begin{equation}
+\label{eq:schwinger-sub}
+\begin{aligned}
+\Delta c_{\mathrm{Schw}}\!\left(\frac{B}{m^2}\right)
+&\;=\; -\frac{1}{8\pi^2}\int_0^\infty \frac{dt}{t^3}\,e^{-t}\,
+\frac{2\alpha t\cosh(2\alpha t)/\sinh(\alpha t) - 2 - \frac{11}{3}(\alpha t)^2}{\alpha^2} \\
+&\;=\; -\frac{127}{1440\pi^2}\left(\frac{B}{m^2}\right)^2 + O\!\left(\frac{B^4}{m^8}\right).
+\end{aligned}
+\end{equation}
+Subtracting $\Delta c_{\mathrm{Schw}}(B/m^2)$ from the charged $\SU(2)$ coefficient $c_{\mathrm{chg}}(L, m^2)$ (and $\frac{1}{2}\Delta c_{\mathrm{Schw}}(B/m^2)$ from $c_{N,0}(L, m^2)$) removes $100\%$ of the continuum finite-$B/m^2$ bias to all orders in $B/m^2$. To prevent finite-volume lowest-Landau-level (LLL) wrap-around when $\xi_{\mathrm{LLL}} = (m^2 - B)^{-1/2}$ approaches $L/2$ (e.g.\ at $m^2 = 0.18$ on $L = 10$, where $B/m^2 = 0.70$ and $\xi_{\mathrm{LLL}} \approx 4.3$), we impose the explicit physical cut $B/m^2 \le 0.57$ uniformly for $c_{N,0}$, retaining $5$ clean mass points $m^2 \in \{0.25, 0.35, 0.50, 0.70, 0.90\}$ at $L = 10$ ($B/m^2 \le 0.503$; $2$ degrees of freedom for the $3$-parameter $(1, m^2\ln m^2, m^2)$ fit) and $4$ clean points $m^2 \in \{0.35, 0.50, 0.70, 0.90\}$ at $L = 8$ ($B/m^2 \le 0.561$; $1$ DOF). Because $c_{N,1}$ and $c_{N,2}$ are UV- and IR-finite (the universal continuum Schwinger integral and LLL pole cancel identically in $c(w_{K_3}) - c(1)$), all $6$ $L=10$ mass points ($3$ DOF) and all $5$ $L=8$ mass points ($2$ DOF) enter their fits.
+
+\begin{table}[t]
+\centering
+\caption{Exact Schwinger-subtracted one-loop matching coefficients $c_{\mathrm{lat}}^{D_4}(w_{K_3}, N)$ and continuum $\Lambda$-parameter ratios for $\SU(2)$, $\SU(3)$, and $\SU(4)$ across the Cure~II family ($a_{\mathrm{NN}} = \sqrt{2}\,a$). Uncertainties propagate the full conservative systematic spread $\max(|\text{log-fit} - \text{low-2 linear}|,\, |L_{10} - L_8|)$ across all three coefficients $(c_{N,0}, c_{N,1}, c_{N,2})$. At $w_{K_3} = 1$, $\Lambda_{D_4,\mathrm{NN}}^{K_3}(\SU(2))/\Lambda_{\ZZ^4}(\SU(2))$ agrees cleanly with Di~Giacomo--Maggiore--Panagopoulos ($0.29$)~\cite{DiGiacomo1987}.}
+\label{tab:lambda-ratios}
+\small
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+Group & $w_{K_3}$ & $c_{\mathrm{lat}}^{D_4}(w_{K_3}, N)$ & $\Lambda_{D_4}^{\mathrm{Cure\,II}}(w)/\Lambda_{D_4}^{K_3}$ & $\Lambda_{D_4,\mathrm{NN}}(w)/\Lambda_{\ZZ^4}$ & $\Lambda_{\MSbar}/\Lambda_{D_4,\mathrm{NN}}(w)$ \\
+\midrule
+\multirow{5}{*}{$\SU(2)$}
+  & $1$             & $-0.3587(14)$ & $1.0000$      & $0.2948(44)$ & $67.25(101)$ \\
+  & $\mathbf{2/3}$  & $\mathbf{-0.3663(15)}$ & $\mathbf{0.9211(59)}$ & $\mathbf{0.2715(44)}$ & $\mathbf{73.01(119)}$ \\
+  & $3/5$           & $-0.3682(16)$ & $0.9027(69)$  & $0.2661(45)$ & $74.50(126)$ \\
+  & $1/2$           & $-0.3712(17)$ & $0.8737(84)$  & $0.2575(46)$ & $76.97(137)$ \\
+  & $0$             & $-0.3902(23)$ & $0.7119(137)$ & $0.2098(51)$ & $94.47(231)$ \\
+\midrule
+\multirow{5}{*}{$\SU(3)$}
+  & $1$             & $-0.6096(21)$ & $1.0000$      & $0.2562(38)$ & $112.45(169)$ \\
+  & $\mathbf{2/3}$  & $\mathbf{-0.6290(23)}$ & $\mathbf{0.8699(56)}$ & $\mathbf{0.2229(36)}$ & $\mathbf{129.26(211)}$ \\
+  & $3/5$           & $-0.6334(24)$ & $0.8429(65)$  & $0.2160(36)$ & $133.41(225)$ \\
+  & $1/2$           & $-0.6404(25)$ & $0.8020(77)$  & $0.2055(37)$ & $140.21(250)$ \\
+  & $0$             & $-0.6809(34)$ & $0.5998(116)$ & $0.1537(38)$ & $187.48(458)$ \\
+\midrule
+\multirow{5}{*}{$\SU(4)$}
+  & $1$             & $-0.8463(28)$ & $1.0000$      & $0.2439(37)$ & $134.61(202)$ \\
+  & $\mathbf{2/3}$  & $\mathbf{-0.8759(30)}$ & $\mathbf{0.8527(55)}$ & $\mathbf{0.2080(34)}$ & $\mathbf{157.86(258)}$ \\
+  & $3/5$           & $-0.8825(31)$ & $0.8229(63)$  & $0.2007(34)$ & $163.58(276)$ \\
+  & $1/2$           & $-0.8928(33)$ & $0.7783(75)$  & $0.1899(34)$ & $172.95(308)$ \\
+  & $0$             & $-0.9524(45)$ & $0.5649(109)$ & $0.1378(34)$ & $238.31(582)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On the $\ZZ^4$ benchmark ($L = 24$, $M_t = 64$, $m^2 \in \{0.05, 0.08, 0.12, 0.18\}$, $1$ DOF), our Schwinger-subtracted extrapolation yields $c_{\mathrm{lat}}^{\ZZ^4}(\SU(2)) = -0.27576$ compared to exact Dashen--Gross $-0.277412$~\cite{DashenGross1981} (a residual of $+0.00165$, or $0.60\%$, attributable to finite-$m^2 \ge 0.05$ lattice-artifact curvature; the equivalent per-$N$ shift $\approx 0.00083$ is comparable to our $D_4$ fit/volume spread $\pm 0.00070$ on $c_{N,0}$ and sets a residual finite-$m^2$ calibration floor of $\sim 0.0008$ on absolute $c_{N,0}$, which cancels identically in all relative ratios $\Lambda_{D_4}^{\mathrm{Cure\,II}}(w_{K_3}) / \Lambda_{D_4}^{K_3}$). On 4D $D_4$ ($L = 6, 8, 10$, $M_t = 10, 12, 12$), fitting the exact quadratic law from $w_{K_3} \in \{1, \frac{1}{2}, 0\}$ reproduces the independent $w_{K_3}^* = \frac{2}{3}$ evaluation to residual $3.74\text{--}6.92 \times 10^{-8}$ across all six $m^2$ values at $L = 10$ (expected $O(B^2) \propto L^{-4}$ finite-$B$ contamination beyond the $B \to 0$ quadratic law), confirming Theorem~\ref{thm:lambda-law} to $8$ digits. The resulting overdetermined continuum coefficients are:
+\begin{equation}
+\label{eq:cN-values}
+c_{N,0} = -0.2223(7), \qquad c_{N,1} = -0.0236(9), \qquad c_{N,2} = -0.00649(8) < 0,
+\end{equation}
+yielding the complete $\Lambda$-ratio predictions in Table~\ref{tab:lambda-ratios} and Figure~\ref{fig:fig1}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/fig1_magic_isotropy_and_lambda.pdf}
+\caption{(a) Exact $O(a^4 F^4)$ rotational-breaking coefficient $c_{S_4}(w_{K_3}) = \frac{1}{12}c_{\Acub}(w_{K_3}) = 3 - \frac{9}{2}w_{K_3}$ of the unique $W(F_4)$ quartic anisotropy across the Cure~II family, vanishing at the unique magic point $w_{K_3}^* = \frac{2}{3}$ inside the hysteresis-free supercritical region $w_{K_3} > \frac{1}{2}$. (b) Exact concave quadratic one-loop $\Lambda$-parameter ratio $\Lambda_{D_4}^{\mathrm{Cure\,II}}(w_{K_3}) / \Lambda_{D_4}^{K_3}$ for $\SU(2)$, $\SU(3)$, and $\SU(4)$ computed from \eqref{eq:clat-exact} and \eqref{eq:cN-values}.}
+\label{fig:fig1}
+\end{figure}
+
+% ==============================================================================
+\section{Exact Real-Symmetrized Triality Decomposition of the Coset Higgs Hessian}
+\label{sec:triality}
+% ==============================================================================
+
+We now derive the exact closed-form operator structure of the coset lattice Higgs Hessian $\Halt(p)$ governing off-diagonal gauge fluctuations around constant involutive backgrounds $U_e \equiv J$ ($J^2 = I_N$, $J A_e J = -A_e$)~\cite{Eriksson2026C7,Eriksson2026C8}. A key structural subtlety of coset perturbations is that inverting a link reverses the exponent \emph{and} conjugates by $J$, leaving the linear perturbation invariant:
+\begin{equation}
+\label{eq:coset-inv}
+U_e^{-1} \;=\; \bigl(J e^{i A_e}\bigr)^{-1} \;=\; e^{-i A_e} J \;=\; J\bigl(J e^{-i A_e} J\bigr) \;=\; J e^{+i A_e}.
+\end{equation}
+Consequently, around any Petrie $4$-cycle $\gamma = (v_0, v_1, v_2, v_3)$ with edges $e_0, e_1, e_2, e_3$, pushing all four factors of $J$ to the left using $J^4 = I_N$ gives $P_\gamma = \exp\bigl(i(-A_{e_0} + A_{e_1} - A_{e_2} + A_{e_3}) + O(A^2)\bigr)$ with alternating phases $(-1)^k$ strictly independent of edge orientation. Shifting to the midpoint real-symmetrized basis $\tilde{H}_{ij}(p) = e^{-i p\cdot e_i/2} H_{ij}(p) e^{+i p\cdot e_j/2}$ makes $\tilde{H}_{\mathrm{alt}}(p)$ a real symmetric $12\times 12$ matrix with twisted gauge zero mode $\tilde{v}^{\mathrm{tw}}_i(p) = 2\cos(p\cdot e_i/2) = 2 c_i(p)$.
+
+\begin{theorem}[Exact All-Momentum Triality Decomposition of $\tilde{H}_{\mathrm{alt}}(p)$]
+\label{thm:triality-decomp}
+Ordering the $12$ positive $D_4$ roots into the three orthogonal triality frames \eqref{eq:triality-frames}, write $c_i(p) = \cos(p\cdot e_i/2)$, $s_i(p) = \sin(p\cdot e_i/2)$, and $c_{(r)}(p) \in \RR^4$ for the four cosines in frame $r \in \{0, 1, 2\}$. Then for every $4$-momentum $p \in \RR^4$, the real-symmetrized coset Hessian obeys the exact $12\times 12$ identity:
+\begin{equation}
+\label{eq:triality-decomp}
+\tilde{H}_{\mathrm{alt}}(p) + \frac{3}{2}\tilde{v}^{\mathrm{tw}}(p)\tilde{v}^{\mathrm{tw}}(p)^T
+\;=\; 6\,\mathrm{diag}\bigl(s(p)\bigr)\bigl(6 I_{12} - E E^T\bigr)\mathrm{diag}\bigl(s(p)\bigr)
+\;+\; \bigoplus_{r=0}^2 B_4\bigl(c_{(r)}(p)\bigr),
+\end{equation}
+where each $4\times 4$ intra-frame block is
+\begin{equation}
+\label{eq:B4-def}
+\begin{aligned}
+B_4(x_0, x_1, x_2, x_3) &\;=\; 24\,\mathrm{diag}(x_0^2, x_1^2, x_2^2, x_3^2) + 6\,\mathbf{x}\mathbf{x}^T + 8\,T_4(\mathbf{x}), \\
+\bigl(T_4(\mathbf{x})\bigr)_{ab} &\;=\; \begin{cases} 0 & a = b, \\ x_k x_l & \{a,b,k,l\} = \{0,1,2,3\}. \end{cases}
+\end{aligned}
+\end{equation}
+Moreover, setting $y_r = E_r^T \mathrm{diag}(s_{(r)}) u^{(r)} \in \RR^4$ for any $u = (u^{(0)}, u^{(1)}, u^{(2)}) \in \RR^{12}$, the inter-frame triality shear is an exact sum of squares:
+\begin{equation}
+\label{eq:shear-sos}
+u^T \Bigl[6\,\mathrm{diag}(s)\bigl(6 I_{12} - E E^T\bigr)\mathrm{diag}(s)\Bigr] u
+\;=\; 6\sum_{0 \le r < r' \le 2} \bigl\|y_r - y_{r'}\bigr\|^2 \;\ge\; 0.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Identity~\eqref{eq:triality-decomp} (including exact cancellation of all imaginary sine terms) is proved symbolically over the exact rational Laurent polynomial ring $\mathbb{Q}[e^{\pm i p_\mu/2}]$ across all $144$ matrix entries for all $p \in \RR^4$ directly from the $72$ Petrie $4$-cycles in SymPy (\texttt{cert\_07}), and verified entry-by-entry (both real $\cos$ and vanishing imaginary $\sin$ parts) directly from \texttt{petrie4Cycles} in Lean~4.36.0 at the high-symmetry momenta $\Gamma = (0,0,0,0)$, $M^* = (\pi,0,0,0)$, and $X = (\pi,\pi,0,0)$ (\path{loop_derived_triality_decomposition_high_symmetry}). For~\eqref{eq:shear-sos}, since $E_r E_r^T = 2 I_4$ we have $\|y_r\|^2 = 2\|\mathrm{diag}(s_{(r)})u^{(r)}\|^2$, whence $6\|\mathrm{diag}(s)u\|^2 - \|E^T\mathrm{diag}(s)u\|^2 = 3\sum_{r=0}^2\|y_r\|^2 - \|\sum_{r=0}^2 y_r\|^2 = \sum_{r<r'}\|y_r - y_{r'}\|^2$, formalized in Lean~4 (\texttt{triality\_interframe\_shear\_psd}).
+\end{proof}
+
+At $\Gamma = (0,0,0,0)$, $s(0) = 0$ and $c(0) = \mathbf{1}_{12}$, so~\eqref{eq:triality-decomp} immediately diagonalizes $\tilde{H}_{\mathrm{alt}}(0) = \bigoplus_{r=0}^2 B_4(\mathbf{1}_4) - 6\,\mathbf{1}_{12}\mathbf{1}_{12}^T$ with exact spectrum $\{0^1, 16^9, 72^2\}$. At $M^* = (\pi, 0, 0, 0)$, the $12$-dimensional space splits orthogonally into the exact spectrum $\{0^1, 8^1, 16^3, 24^3, 36^2, 44^2\}$, where the unique global minimum nonzero eigenvalue $\lambda_2 = 8$ is carried by the triality-symmetric $c = 0$ mode $(1,1,0,0,\,1,1,0,0,\,1,1,0,0)$. Complete $12$-vector pairwise-orthogonal integer eigenbases at both $\Gamma$ and $M^*$ are formally machine-checked directly from \texttt{petrie4Cycles} in Lean~4 (\path{loop_derived_full_diagonalization_gamma_and_mstar}), and the full Brillouin-zone band structure is displayed in Figure~\ref{fig:fig3}(b).
+
+% ==============================================================================
+\section{Live 4D \texorpdfstring{$\SU(3)$}{SU(3)} Monte Carlo Benchmark of Magic \texorpdfstring{$w_{K_3}^* = \frac{2}{3}$}{wK3* = 2/3}}
+\label{sec:qmc}
+% ==============================================================================
+
+To test our theoretical predictions non-perturbatively in four dimensions, we performed a $37$-chain live $\SU(3)$ Metropolis Monte Carlo benchmark on a $L = 4$ $D_4$ torus ($128$ sites, $1{,}536$ directed links, $4{,}096$ $K_3$ triangles, $9{,}216$ $\Ptet$ Petrie $4$-cycles) using exact Hermitian spectral exponentiation (\texttt{np.linalg.eigh}) with periodic Gram--Schmidt reunitarization and an exact $13$-color conflict-free link decomposition (verified by \texttt{pytest} against global action differences to $< 10^{-12}$). Across all $37$ chains, the maximum observed unitarity and determinant errors were $\max\|U^\dagger U - I_3\|_\infty = 1.11 \times 10^{-15}$ and $\max|\det U - 1| = 1.12 \times 10^{-15}$. All uncertainties are $10$-block jackknife errors.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/fig2_magic_su3_phase_and_duality.pdf}
+\caption{(a) Live 4D $\SU(3)$ QMC phase scan of the magic isotropic Cure~II action $w_{K_3}^* = \frac{2}{3}$ ($\alpha = 2$, $\beta_P = \frac{1}{3}$) on $L = 4$ $D_4$: Hot (Haar), Cold ($I_3$), and $\CP^2$ ($J_3$) starts collapse onto a single hysteresis-free curve across $\beta \in [0.5, 5.0]$, matching exact $O(\beta^2)$ strong-coupling expansions at low $\beta$. (b) Weak-coupling plaquette deficit ratio $\langle u_{\Ptet}\rangle / \langle u_{K_3}\rangle$ approaching the universal one-loop duality limit $\frac{4}{3}$ at $\beta \in \{8, 12, 16\}$ for both $w_{K_3}^* = \frac{2}{3}$ and pure $K_3$ ($w_{K_3} = 1$).}
+\label{fig:fig2}
+\end{figure}
+
+\subsection{Strong-Coupling \texorpdfstring{$O(\beta^2)$}{O(beta2)} Exactness and Hysteresis-Free Single Phase}
+For $\SU(3)$ at magic $w_{K_3}^* = \frac{2}{3}$ ($\alpha = 2$, $\beta_P = \frac{1}{3}$), the exact strong-coupling character expansion of~\cite{Eriksson2026C8} predicts
+\begin{equation}
+\label{eq:sc-magic}
+\langle P_{K_3}\rangle = \frac{1}{9}\beta + \frac{1}{27}\beta^2 + O(\beta^3),
+\qquad
+\langle P_{\Ptet}\rangle = \frac{1}{54}\beta + \frac{49}{1944}\beta^2 + O(\beta^3),
+\end{equation}
+verified symbolically in SymPy (\texttt{cert\_09}). Using Haar-proposal chains ($n_{\mathrm{therm}} = 30$, $n_{\mathrm{meas}} = 260$), we obtain:
+\begin{itemize}
+\item $\beta = 0.15$: $\langle P_{K_3}\rangle = 0.01750(19)$ vs.\ $O(\beta^2) = 0.01750$ ($0.0\sigma$); $\langle P_{\Ptet}\rangle = 0.00330(13)$ vs.\ $0.00334$ ($0.3\sigma$).
+\item $\beta = 0.25$: $\langle P_{K_3}\rangle = 0.03024(24)$ vs.\ $0.03009$; $\langle P_{\Ptet}\rangle = 0.00654(13)$ vs.\ $0.00620$.
+\item $\beta = 0.40$: $\langle P_{K_3}\rangle = 0.05202(25)$ vs.\ $0.05037$; $\langle P_{\Ptet}\rangle = 0.01264(15)$ vs.\ $0.01144$ (clean $O(\beta^3)$ onset).
+\end{itemize}
+Across the full coupling range $\beta \in \{0.5, 1.0, 1.5, 2.0, 3.0, 5.0\}$ ($n_{\mathrm{therm}} = 180$ for $\beta \le 1.5$, $n_{\mathrm{therm}} = 360$ for $\beta \ge 2.0$, $n_{\mathrm{meas}} = 160$, $5$ hits per link), Table~\ref{tab:magic-phase} and Figure~\ref{fig:fig2}(a) confirm complete hysteresis-free collapse of Hot (Haar), Cold ($I_3$), and $\CP^2$ ($J_3 = \mathrm{diag}(-1,-1,1)$) initializations ($\max$ tension $\le 1.4\sigma$), confirming that the magic $O(a^4 F^4)$-isotropic action completely eradicates the $\CP^2$ false vacuum.
+
+\begin{table}[t]
+\centering
+\caption{Live 4D $\SU(3)$ QMC phase scan at the magic supercritical Cure~II point $w_{K_3}^* = \frac{2}{3}$ on $L = 4$ $D_4$ ($128$ sites, $1{,}536$ links). All three starts (Hot, $I_3$, $\CP^2$) converge to a unique phase within $1.4\sigma$ jackknife statistics across the entire $\beta$ range.}
+\label{tab:magic-phase}
+\small
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+& \multicolumn{2}{c}{Hot (Haar) start} & \multicolumn{2}{c}{Cold ($I_3$) start} & \multicolumn{2}{c}{$\CP^2$ ($J_3$) start} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+$\beta$ & $\langle P_{K_3}\rangle$ & $\langle P_{\Ptet}\rangle$ & $\langle P_{K_3}\rangle$ & $\langle P_{\Ptet}\rangle$ & $\langle P_{K_3}\rangle$ & $\langle P_{\Ptet}\rangle$ \\
+\midrule
+$0.5$ & $0.0678(6)$  & $0.0187(3)$  & $0.0675(3)$  & $0.0182(2)$  & $0.0680(3)$  & $0.0185(2)$ \\
+$1.0$ & $0.1922(10)$ & $0.0873(8)$  & $0.1916(8)$  & $0.0868(6)$  & $0.1900(15)$ & $0.0853(12)$ \\
+$1.5$ & $0.6289(23)$ & $0.5343(27)$ & $0.6303(15)$ & $0.5365(19)$ & $0.6288(8)$  & $0.5344(10)$ \\
+$2.0$ & $0.7419(8)$  & $0.6697(10)$ & $0.7423(7)$  & $0.6704(8)$  & $0.7420(5)$  & $0.6699(7)$ \\
+$3.0$ & $0.8362(4)$  & $0.7871(5)$  & $0.8359(4)$  & $0.7867(5)$  & $0.8365(2)$  & $0.7875(3)$ \\
+$5.0$ & $0.9048(3)$  & $0.8749(3)$  & $0.9046(2)$  & $0.8747(3)$  & $0.9050(3)$  & $0.8752(4)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Weak-Coupling \texorpdfstring{$\frac{4}{3}$}{4/3} Duality and Planar Orthogonal Wilson Loops}
+Using the exact $\SU(3)$ Cure~II dictionary $g_0^2 = 1/\beta$ from~\eqref{eq:beta-g0-dict}, the universal one-loop plaquette deficits are $\langle u_{K_3}\rangle = \frac{11}{24\beta} + O(\beta^{-2})$ and $\langle u_{\Ptet}\rangle = \frac{11}{18\beta} + O(\beta^{-2})$, with ratio $\langle u_{\Ptet}\rangle/\langle u_{K_3}\rangle \to \frac{4}{3} = 1.3333$. Holding the renormalized coupling $g_{\MSbar}^2(\mu)$ fixed between $w_{K_3}^* = \frac{2}{3}$ and pure $K_3$ ($w_{K_3} = 1$) requires a perturbative bare-coupling shift
+\begin{equation}
+\label{eq:delta-beta-eff}
+\Delta\beta_{\mathrm{eff}} \;=\; -\frac{N}{3}\Bigl[c_{\mathrm{lat}}^{D_4}\!\Bigl(\tfrac{2}{3}, N\Bigr) - c_{\mathrm{lat}}^{D_4}(1, N)\Bigr] \;\approx\; +0.019 \qquad (N = 3).
+\end{equation}
+At weak coupling $\beta \in \{8, 12, 16\}$ ($n_{\mathrm{therm}} = 120$, $n_{\mathrm{meas}} = 160$), Table~\ref{tab:weak-wilson} (top) confirms the universal $\frac{4}{3}$ limit: the measured splittings $\Delta u_{K_3} = u_{K_3}(\frac{2}{3}) - u_{K_3}(1) = 0.00032(22),\, 0.00007(11),\, 0.00012(8)$ (each $0.6\text{--}1.5\sigma$ above zero) are consistent in sign and order of magnitude with the effective-coupling estimate $\frac{11}{24\beta^2}\Delta\beta_{\mathrm{eff}} \approx 0.00014,\, 0.00006,\, 0.000035$ (up to non-universal finite two-loop plaquette matching terms for this UV-sensitive short-distance observable).
+
+Finally, we measured planar rectangular Wilson loops $W(R, T)$ constructed along all $18$ orthogonal positive-root pairs $(e_i, e_j)$ ($e_i \cdot e_j = 0$, forming exact $2$D square sublattices of spacing $a_{\mathrm{NN}} = \sqrt{2}\,a$ embedded in $D_4$) together with the jackknife Creutz ratio $\chi(2,2) = -\ln\bigl[W(2,2)W(1,1)/W(1,2)^2\bigr]$ across $\beta \in \{1.4, 1.6, 1.8, 2.0, 2.5\}$ ($n_{\mathrm{therm}} = 200$, $n_{\mathrm{meas}} = 220$). Table~\ref{tab:weak-wilson} (bottom) and Figure~\ref{fig:fig3}(a) demonstrate positive confining string tensions $\chi(2,2) \in [0.023, 0.111]$ for both actions, with $W(R, T)$ at magic $w_{K_3}^* = \frac{2}{3}$ sitting systematically below pure $K_3$ at equal bare $\beta$ (with an effective intermediate-coupling shift $\Delta\beta \approx 0.05\text{--}0.06$ reflecting non-perturbative and UV-perimeter effects beyond the one-loop shift~\eqref{eq:delta-beta-eff}). Note that for $w_{K_3}^* = \frac{2}{3}$, $\chi(2,2)$ exhibits a $2.3\sigma$ non-monotonic fluctuation between $\beta = 1.8$ ($0.0345(38)$) and $\beta = 2.0$ ($0.0503(58)$); because $W(2,2)$ spans half the periodic $L = 4$ torus ($L/2 = 2$) and each jackknife block averages $22$ consecutive sweeps, precision continuum string-tension extraction requires larger volumes ($L \ge 6$) and longer chains, which we defer to future spectroscopy studies.
+
+\begin{table}[t]
+\centering
+\caption{Top: Weak-coupling $\SU(3)$ plaquette deficits and $\frac{4}{3}$ duality ratio comparing magic $w_{K_3}^* = \frac{2}{3}$ against pure $K_3$ ($w_{K_3} = 1$) at $\beta \in \{8, 12, 16\}$; ratio uncertainties are conservative uncorrelated quadrature bounds from the individual jackknife errors (positive configuration-level correlation reduces the true ratio variance). Bottom: Planar orthogonal Wilson loops $W(1,1), W(1,2), W(2,2)$ and direct jackknife Creutz ratios $\chi(2,2)$ across $\beta \in \{1.4, 1.6, 1.8, 2.0, 2.5\}$ on $L = 4$ $D_4$.}
+\label{tab:weak-wilson}
+\small
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+\multicolumn{7}{c}{\emph{Weak-Coupling $\frac{4}{3}$ Duality \& Two-Loop Splitting}} \\
+$w_{K_3}$ & $\beta$ & $\langle u_{K_3}\rangle$ & $1$-loop $\frac{11}{24\beta}$ & $\langle u_{\Ptet}\rangle$ & $1$-loop $\frac{11}{18\beta}$ & $\langle u_{\Ptet}\rangle/\langle u_{K_3}\rangle$ \\
+\midrule
+$2/3$ & $8.0$  & $0.05849(19)$ & $0.05729$ & $0.07731(25)$ & $0.07639$ & $1.3217(60)$ \\
+$2/3$ & $12.0$ & $0.03860(6)$  & $0.03819$ & $0.05117(7)$  & $0.05093$ & $1.3255(27)$ \\
+$2/3$ & $16.0$ & $0.02893(6)$  & $0.02865$ & $0.03840(8)$  & $0.03819$ & $1.3275(41)$ \\
+$1.0$ & $8.0$  & $0.05817(11)$ & $0.05729$ & $0.07695(14)$ & $0.07639$ & $1.3228(34)$ \\
+$1.0$ & $12.0$ & $0.03854(9)$  & $0.03819$ & $0.05111(12)$ & $0.05093$ & $1.3262(43)$ \\
+$1.0$ & $16.0$ & $0.02881(5)$  & $0.02865$ & $0.03827(7)$  & $0.03819$ & $1.3282(35)$ \\
+\midrule
+\multicolumn{7}{c}{\emph{Planar Orthogonal Wilson Loops \& Creutz Ratio $\chi(2,2)$}} \\
+$w_{K_3}$ & $\beta$ & $W(1,1)$ & $W(1,2)$ & $W(2,2)$ & $\chi(2,2)$ & --- \\
+\midrule
+$2/3$ & $1.4$ & $0.3709(14)$ & $0.1938(15)$ & $0.0919(12)$ & $0.0971(97)$ & --- \\
+$2/3$ & $1.6$ & $0.4605(17)$ & $0.2797(19)$ & $0.1578(21)$ & $0.0740(99)$ & --- \\
+$2/3$ & $1.8$ & $0.5257(10)$ & $0.3500(14)$ & $0.2251(16)$ & $0.0345(38)$ & --- \\
+$2/3$ & $2.0$ & $0.5762(8)$  & $0.4056(11)$ & $0.2715(20)$ & $0.0503(58)$ & --- \\
+$2/3$ & $2.5$ & $0.6662(12)$ & $0.5173(18)$ & $0.3926(18)$ & $0.0227(24)$ & --- \\
+$1.0$ & $1.4$ & $0.3965(19)$ & $0.2168(21)$ & $0.1061(21)$ & $0.1109(71)$ & --- \\
+$1.0$ & $1.6$ & $0.4772(19)$ & $0.2958(25)$ & $0.1698(30)$ & $0.0764(86)$ & --- \\
+$1.0$ & $1.8$ & $0.5390(13)$ & $0.3652(20)$ & $0.2330(19)$ & $0.0603(63)$ & --- \\
+$1.0$ & $2.0$ & $0.5874(4)$  & $0.4196(9)$  & $0.2848(16)$ & $0.0509(48)$ & --- \\
+$1.0$ & $2.5$ & $0.6723(5)$  & $0.5250(11)$ & $0.3987(23)$ & $0.0277(32)$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/fig3_wilson_loops_and_triality.pdf}
+\caption{(a) 4D $\SU(3)$ planar orthogonal Wilson loops $W(1,1)$ and jackknife Creutz ratios $\chi(2,2)$ for magic $w_{K_3}^* = \frac{2}{3}$ vs.\ pure $K_3$ ($w_{K_3} = 1$) across $\beta \in [1.4, 2.5]$ on $L = 4$ $D_4$. (b) Exact Brillouin-zone eigenvalue bands of the real-symmetrized coset Higgs Hessian $\tilde{H}_{\mathrm{alt}}(p)$ computed via Theorem~\ref{thm:triality-decomp} along $\Gamma \to M^* \to X \to W \to \Gamma$, showing the twisted gauge zero mode $\lambda_1 \equiv 0$ and the exact physical spectral window $\lambda_2(p) \in [8, 72]$ attained at $M^*$.}
+\label{fig:fig3}
+\end{figure}
+
+% ==============================================================================
+\section{Machine-Checked Verification Provenance and Reproducibility}
+\label{sec:provenance}
+% ==============================================================================
+
+Every claim in this paper is tied 1:1 to public machine-checked artifacts in \url{https://github.com/lluiseriksson/d4-ym-magic-isotropic-lambda}:
+\begin{enumerate}
+\item \textbf{Standalone Lean~4.36.0 (\path{lean/D4MagicIsotropicCureIIAndLambdaRatio.lean}):} $15$ theorems with zero external imports, zero \texttt{sorry}, zero \texttt{native\_decide}, zero compiler warnings, and standard core axioms only (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}): $10$ theorems directly loop-derived from \texttt{d4PosRoots}/\texttt{k3Triangles}/\texttt{petrie4Cycles}, $2$ $\mathfrak{so}(4)$ and $W(F_4)$ Hadamard matrix theorems, $1$ concrete $\SU(2)$ Pauli and $\SU(3)$ Gell-Mann matrix Fierz trace + general-$N$ theorem, and $2$ universal algebraic lemmas (strict quadratic concavity and inter-frame shear sum-of-squares PSD).
+\item \textbf{AST-Audited Zero-Float SymPy (\path{src/verify_zero_float.py}):} $10/10$ exact symbolic certificates; \texttt{cert\_10} enforces via Python AST inspection zero float literals, zero \texttt{float()}/\texttt{Float()}/\texttt{.evalf()}/\texttt{.n()} calls, and zero floating-point library imports.
+\item \textbf{Regression Suite (\path{tests/test_verify.py}):} $14/14$ \texttt{pytest} tests covering all $10$ zero-float certificates, exact staple-vs-global-action $\Delta S$ agreement ($< 10^{-12}$), exhaustive $13$-color conflict-free link partitioning, exact \texttt{eigh} $\SU(3)$ unitarity/determinant ($< 10^{-13}$), constant-$B$ gauge invariance $\|H(B) G(B)\|_\infty < 10^{-12}$, and archived JSON consistency.
+\item \textbf{Live Background-Field \& QMC Data:} Raw finite-$B/m^2$ background-field and $37$-chain QMC outputs are archived in \path{artifacts/cycle9_live_results.json}; primary Schwinger-subtracted continuum $\Lambda$ tables are archived in \path{artifacts/cycle9_schwinger_summary.json} from \path{src/analyze_lambda_schwinger.py}.
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{Exact 1:1 verification provenance mapping every result in this paper to its machine-checked Lean~4.36.0 theorem, zero-float SymPy certificate, and live numerical artifact, with explicit scope distinctions.}
+\label{tab:provenance}
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llll@{}}
+\toprule
+Paper Result & Lean~4.36.0 Theorem (Scope) & SymPy Cert & Numerical / Test Artifact \\
+\midrule
+$D_4$ counts \& frames~\eqref{eq:frame-orthog} & \texttt{d4\_loop\_counts}, \texttt{d4\_triality\_frame\_orthogonality} (loop-derived) & \texttt{cert\_01} & \texttt{test\_verify.py} \\
+$\Tr(F^4)$ \& $W(F_4)$ $S_4{+}12\Acub$ & \texttt{so4\_trace\_F4\_identity}, \texttt{wF4\_hadamard\_invariance\_S4\_plus\_12Acub} (matrix) & \texttt{cert\_02} & \texttt{test\_verify.py} \\
+$K_3, \Ptet$ flux moments (Thm.~\ref{thm:flux-moments}) & \texttt{k3\_/ptet\_second\_/fourth\_moment\_exact} (loop-derived) & \texttt{cert\_02} & \texttt{test\_verify.py} \\
+Magic $w_{K_3}^* = \frac{2}{3}$ isotropy (Thm.~\ref{thm:magic-isotropy}) & \texttt{magic\_cureII\_o4\_isotropy\_and\_uniqueness} (loop-derived) & \texttt{cert\_03} & Fig.~\ref{fig:fig1}(a) \\
+$O(a^6 F^6)$ onset $2 : \frac{7}{4} : \frac{4}{3}$ (Thm.~\ref{thm:o6-breaking}) & \texttt{magic\_cureII\_o6\_anisotropy\_witness} (loop-derived) & \texttt{cert\_04} & \texttt{test\_verify.py} \\
+$\SU(N)$ Fierz traces~\eqref{eq:fierz-id} & \texttt{sun\_fierz\_matrix\_traces\_and\_general\_N} ($\SU(2),\SU(3)$ mat.\ + all-$N$) & \texttt{cert\_05} & Table~\ref{tab:lambda-ratios} \\
+Strict quadratic concavity~\eqref{eq:concavity} & \texttt{quadratic\_concavity\_law} (universal algebraic lemma, $< 0$ for $B \neq 0$) & \texttt{cert\_06} & \texttt{cycle9\_schwinger\_summary.json} \\
+Triality decomp.\ (Thm.~\ref{thm:triality-decomp}) & \texttt{loop\_derived\_triality\_decomposition\_high\_symmetry} ($\Gamma,M^*,X$, Re+Im) & \texttt{cert\_07} (all $p$) & Fig.~\ref{fig:fig3}(b) \\
+Shear SoS \& $\Gamma, M^*$ 12D diag. & \texttt{triality\_interframe\_shear\_psd} (alg.), \texttt{loop\_derived\_full\_diag...} (loop) & \texttt{cert\_08} & Fig.~\ref{fig:fig3}(b) \\
+$\SU(3)$ $w^*=\frac{2}{3}$ strong/weak \& QMC & --- (numerical) & \texttt{cert\_09}, \texttt{cert\_10} & \texttt{cycle9\_live\_results.json} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ==============================================================================
+\section{Conclusion and Outlook}
+\label{sec:conclusion}
+% ==============================================================================
+
+We have shown that within the reflection-positive, tree-level $O(a^2)$-Symanzik-improved Cure~II family on the 4D $D_4$ lattice, the $W(F_4) = \mathrm{Aut}(D_4)$ point group locks quartic rotational breaking into the unique combination $S_4 + 12\Acub$, on which $K_3$ and $\Ptet$ carry opposite signs in exact ratio $-1 : +6$. Consequently, the unique magic coupling ratio $w_{K_3}^* = \frac{2}{3}$ ($\alpha = 2$, $\beta_P = \frac{1}{3}$) cancels quartic rotational breaking identically, delivering exact $O(a^4 F^4)$ $\SO(4)$ rotational isotropy strictly inside the hysteresis-free supercritical phase ($w_{K_3}^* > \frac{1}{2}$). Combined with the exact all-$N$ concave quadratic $\Lambda$-parameter law~\eqref{eq:clat-exact} and our live 4D $\SU(3)$ QMC benchmarks, the magic $w_{K_3}^* = \frac{2}{3}$ Cure~II action emerges as the canonical reflection-positive, maximally isotropic zero-straddling action for future precision $D_4$ Yang--Mills spectroscopy, glueball mass-gap scaling, and constructive continuum-limit analysis. Meanwhile, the exact triality decomposition~\eqref{eq:triality-decomp} of $\tilde{H}_{\mathrm{alt}}(p)$ isolates the inter-frame shear as a manifest sum of squares, opening a direct algebraic path toward a completely analytic proof of the global Brillouin-zone coset spectral gap $\lambda_2(\Halt(p)) \ge 8$.
+
+{\raggedright
+\begin{thebibliography}{99}
+
+\bibitem{Celmaster1982}
+W.~Celmaster,
+\emph{Gauge theories on the body-centered hypercubic lattice},
+Phys.\ Rev.\ D \textbf{26}, 2955--2963 (1982).
+
+\bibitem{Celmaster1983}
+W.~Celmaster,
+\emph{Average plaquette of $\SU(2)$ gauge theory on a body-centered hypercubic lattice},
+Phys.\ Rev.\ D \textbf{28}, 2076--2078 (1983).
+
+\bibitem{DashenGross1981}
+R.~Dashen and D.~J.~Gross,
+\emph{The relationship between lattice and continuum definitions of the gauge-theory coupling},
+Phys.\ Rev.\ D \textbf{23}, 2340--2348 (1981).
+
+\bibitem{Weisz1983}
+P.~Weisz,
+\emph{Continuum limit improved lattice action for pure Yang--Mills theory (I)},
+Nucl.\ Phys.\ B \textbf{212}, 1--17 (1983).
+
+\bibitem{DiGiacomo1987}
+A.~Di~Giacomo, M.~Maggiore, and H.~Panagopoulos,
+\emph{The $\Lambda$ parameter of lattice Yang--Mills theory on a body-centered hypercubic lattice},
+Phys.\ Rev.\ D \textbf{36}, 2563--2566 (1987).
+
+\bibitem{Eriksson2026C1}
+L.~Eriksson,
+\emph{Triality and Symanzik dichotomy on the $D_4$ lattice},
+AIRR.SCIENCE Record \texttt{ARR-2026-4QXBFER5338X7V5N} (2026).
+
+\bibitem{Eriksson2026C2}
+L.~Eriksson,
+\emph{Reflection-positive Petrie-improved Yang--Mills actions on the $D_4$ lattice},
+AIRR.SCIENCE Record \texttt{ARR-2026-58SZXJ9RTC8KW88Z} (2026).
+
+\bibitem{Eriksson2026C3}
+L.~Eriksson,
+\emph{Vacuum rigidity and reflection positivity of $D_4$ Petrie Yang--Mills},
+AIRR.SCIENCE Record \texttt{ARR-2026-4E0Z96CF2294DSQJ} (2026).
+
+\bibitem{Eriksson2026C4}
+L.~Eriksson,
+\emph{Cluster expansion and $\mathbb{RP}^2$ vacuum stability on the $D_4$ lattice},
+AIRR.SCIENCE Record \texttt{ARR-2026-4J58MGMZPX8F9AQ0} (2026).
+
+\bibitem{Eriksson2026C5}
+L.~Eriksson,
+\emph{Topological admissibility thresholds for 4D $D_4$ Yang--Mills},
+AIRR.SCIENCE Record \texttt{ARR-2026-60RBETQ7DM9Y3TP6} (2026).
+
+\bibitem{Eriksson2026C6}
+L.~Eriksson,
+\emph{Exact gradient-flow smoothing and vacuum stability on the 4D $D_4$ lattice},
+AIRR.SCIENCE Record \texttt{ARR-2026-2Q44JCGQ3Q81W8RN} (2026).
+
+\bibitem{Eriksson2026C7}
+L.~Eriksson,
+\emph{Exact $\SU(N)$ involutive vacua and gradient flow on the 4D $D_4$ lattice},
+AIRR.SCIENCE Record \texttt{ARR-2026-2S3H8DQ00G9MZ875} (2026).
+
+\bibitem{Eriksson2026C8}
+L.~Eriksson,
+\emph{One-loop quantum Coleman--Weinberg stability, exact $\frac{4}{3}$ plaquette duality, and $\SU(3)$ phase structure of 4D $D_4$ lattice Yang--Mills},
+AIRR.SCIENCE Record \texttt{ARR-2026-376DG2KD309J4SMZ} (2026).
+
+\end{thebibliography}
+}
+
+\end{document}
